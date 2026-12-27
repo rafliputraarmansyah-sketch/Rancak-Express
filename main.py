@@ -3,10 +3,10 @@ import time
 
 from algoritma.bfs import BFSTraversal
 from algoritma.dfs import DFSTraversal
-from modules.campus_graph import CampusGraph
-from modules.generate_csv import DatasetGenerator
-from modules.hash_table import HashTable, Paket
-from modules.log_history import DeliveryLog
+from core.campus_graph import CampusGraph
+from core.hash_table import HashTable, Paket
+from core.log_history import DeliveryLog
+from utils.generate_csv import DatasetGenerator
 
 
 class RancakExpressApp:
