@@ -88,3 +88,11 @@ python main.py
 
 - **Pencarian Rute Berbasis Jumlah Transit Minimum (Unweighted BFS):** Algoritma *Breadth-First Search* pada `BFSTraversal` dirancang untuk mencari jalur pengiriman dengan **jumlah transit (perpindahan) gedung paling sedikit** dari titik keberangkatan menuju gedung tujuan.
 - **Peran Bobot Jarak (Meter) pada Adjacency Matrix:** Bobot jarak antar-gedung yang tersimpan di dalam *Adjacency Matrix* `14 × 14` dijumlahkan setelah jalur hasil traversal terbentuk guna menampilkan **estimasi total jarak tempuh kurir (meter)**. Selain itu, pada fitur **Rute Multi-Paket (`bfs_multi_drop`)**, total jarak meter ini dimanfaatkan sebagai **pemecah seri (*tie-breaker*)** ketika memilih pemberhentian gedung berikutnya apabila terdapat beberapa kandidat gedung tujuan dengan jumlah langkah transit yang sama.
+
+---
+
+## Versi Desktop GUI
+
+Tersedia juga versi antarmuka grafis (**Desktop GUI**) bertema *Dark-Orange* yang dilengkapi visualisasi peta graf interaktif (14 gedung & 23 jalur), animasi pergerakan kurir, serta grafik batang *benchmark* pada repository terpisah:
+
+- **Repository GUI:** [Rancak-Express-GUI](https://github.com/rafliputraarmansyah-sketch/Rancak-Express-GUI)
